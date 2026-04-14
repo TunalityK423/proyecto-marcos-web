@@ -1,0 +1,28 @@
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:active,
+.navbar-toggler-icon:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    border: none !important;
+}
+.card img{
+    height: 150px;
+    object-fit: cover;
+    border-radius:10px;
+}
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+footer{
+    background-color: #212529;
+    color: white;
+    text-align: center; 
+    padding: 15px;
+}
+@media (min-width: 768px){
+    .hero{
+        padding: 70px 30px;
+    }
+}
